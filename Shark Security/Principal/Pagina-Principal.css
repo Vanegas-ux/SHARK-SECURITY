@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== FONDO ===== */
+
+#fondo-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    width: auto;
+    height: auto;
+    z-index: -2;
+    object-fit: cover;
+    filter: brightness(0.7);
+    background: #000000;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+    background-color: #000;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover {
+    color: #0077ff;
+}
+
+#hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#logo {
+    height: 280px;
+    width: 280px;
+}
+
+.logo-separator {
+    width: 15px;
+    height: 180px;
+    background-color: #0b48a3;
+    box-shadow: #0a48a4 -12px 5px 10px;
+}
+
+#site-name {
+    font-family: "Orbitron", sans-serif;
+    font-size: 3.8rem;
+    font-weight: 800;
+    letter-spacing: 3.5px;
+    /* mirar el como organizar la letra */
+    color: #236cd8;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #d8d6d6;
+}
+
+.btn-sharkbot {
+    background: none;
+    color: #fff;
+    border: 2px solid #00c6fb;
+    border-radius: 30px;
+    padding: 10px 50px;
+    font-size: 1.2rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 0 10px #005bea55;
+}
+
+.btn-sharkbot:hover {
+    background: #03378b;
+    color: #fff;
+    box-shadow: 0 0 20px #00c6fb99;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    border-radius: 12px;
+    width: 140px;
+    text-align: center;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.3s ease, background 0.3s ease;
+    /* Pedir que me haga una animacion de cuando pase el cursor que los mensajes aparezcan abajo con un efecto de deslizamiento y los iconos mas grandesitos*/
+}
+
+.menu-icon img {
+    height: 100px;
+    width: 200px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    color: #b3b0b0;
+    transition: transform 0.3s ease; /* para agrandar suavemente */
+}
+
+.menu-icon span {
+    display: block;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.menu-icon:hover {
+    background: rgba(15, 15, 109, 0.385);
+    transform: translateY(-10px);
+}
+
+.menu-icon:hover img {
+    transform: scale(1.5); /* icono más grande */
+}
+
+.menu-icon:hover span {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+#how-protects {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 700px;
+    padding: 120px 20px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+#how-protects .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.video-box video {
+    width: 600px;
+    height: 300px;
+    border-radius: 20px;
+    background-color: #06215A;
+    margin-left: -50px;
+}
+
+.protect-info h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-right: -50px;
+}
+
+.protect-info ul {
+    font-size: 1.8rem;
+    list-style: none;
+    padding: 0;
+}
+
+.protect-info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.protect-info li img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+/* ===== TESTIMONIOS Y ALERTAS ===== */
+.testimonios-alertas {
+    display: flex;
+    justify-content: space-between;
+    background-color: #16162E;
+    padding: 20px;
+    border-radius: 40px 40px 0 0;
+    min-height: 270px;
+    align-items: stretch;
+}
+
+.contenedor-testimonios {
+    display: flex;
+    background-color: black;
+    border-radius: 20px;
+    padding: 20px;
+    flex: 1;
+    margin-right: 20px;
+}
+
+.sidebar-testimonios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.sidebar-testimonios img {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+.btn-agregar {
+    background: none;
+    border: 1px solid #00A3FF;
+    color: #00A3FF;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.contenido-testimonio {
+    flex: 1;
+}
+
+.navegacion-testimonio {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.contenedor-alertas {
+    flex: 1;
+}
+
+.alerta {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.alerta img {
+    width: 25px;
+    margin-right: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    #how-protects {
+        flex-direction: column;
+    }
+
+    .video-box video {
+        width: 100%;
+    }
+
+    .testimonios-alertas {
+        flex-direction: column;
+    }
+}
